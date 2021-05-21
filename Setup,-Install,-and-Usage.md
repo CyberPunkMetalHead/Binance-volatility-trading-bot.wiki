@@ -30,7 +30,7 @@
     Copy-Item creds.example.yml -Destination creds.yml
     ```
     
-    - Edit the file.
+3. Edit the credentials yaml file and enter your API key.
     
     ```yml
     # MAIN NET
@@ -40,9 +40,9 @@
     ```
 
 
-3. Configure input params as in `config.yml` (see configuration wiki)
+4. Configure input params as in `config.yml` (see configuration wiki)
 
-4. Run the script
+5. Run the script
     - Standard 
         ```sh
         python3 Binance\ Detect\ Moonings.py
@@ -53,7 +53,7 @@
         ```
         The logs are stored in log.txt. To stop the process either look in your process list with `ps aux | grep -i python3` and kill with `kill PROCESS_ID` or `killall python3` when you know what you're doing.
 
-5. Use the `--help` flag if you want to see supported arguments
+> Use the `--help` flag if you want to see supported arguments
 ```sh
 optional arguments:
   -h, --help            show this help message and exit
