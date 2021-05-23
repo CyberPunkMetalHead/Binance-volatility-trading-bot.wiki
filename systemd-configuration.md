@@ -1,5 +1,7 @@
 # Systemd service (**linux only**)
 
+> [Courtesy of @lavaground](https://github.com/CyberPunkMetalHead/Binance-volatility-trading-bot/pull/138)
+
 The systemd-version used for this setup is `219`, we'll be using a `venv` for python and `nano` for text-operations, the sample user is called `ec2-user` and the bot is cloned to `/home/ec2-user/bot`.
 
 `Paste code in nano = mouse-rightclick`
